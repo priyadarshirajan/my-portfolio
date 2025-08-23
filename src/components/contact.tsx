@@ -79,7 +79,7 @@ const Contact: React.FC<ContactProps> = ({
               </div>
             </div>
           </div>
-          <div className="bg-gray-800/80 p-8 rounded-xl">
+          {/* <div className="bg-gray-800/80 p-8 rounded-xl">
             <div className="space-y-6">
               <div>
                 <input
@@ -118,7 +118,7 @@ const Contact: React.FC<ContactProps> = ({
                 Send Message
               </button>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

@@ -45,7 +45,9 @@ export default function Hero() {
           Full Stack Developer
         </h1>
         <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
-          Creating beautiful, functional, and user-centered digital experiences with TypeScript
+          I am a Problem Solver and Solution Giver, I never say impossible.
+          Since I am just a beginer in the industry so I firmly believe in
+          hard-work, learning and adoption.
         </p>
         
         {/* Action buttons */}
